@@ -1,0 +1,18 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "RoboDog: laptop webcam",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/run_local_camera.py",
+      "python": "${workspaceFolder}/.venv-web/Scripts/python.exe",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "env": {
+        "ACCESS_TOKEN": "robodog-preview-only"
+      },
+      "justMyCode": true
+    }
+  ]
+}

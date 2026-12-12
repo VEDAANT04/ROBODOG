@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1018">
+  <title>RoboDog Camera</title>
+  <link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>RoboDog <span>Camera</span></h1>
+      <div class="connection"><span id="status" role="status">Disconnected</span><button id="disconnect" type="button" hidden>Disconnect</button></div>
+    </header>
+    <section class="viewer" aria-label="RoboDog camera view">
+      <img id="feed" alt="Live view from RoboDog’s camera" hidden>
+      <div id="placeholder">
+        <svg aria-hidden="true" viewBox="0 0 48 48" fill="none"><rect x="6" y="14" width="36" height="26" rx="6"/><path d="m15 14 3-6h12l3 6"/><circle cx="24" cy="27" r="8"/></svg>
+        <h2 id="view-title">Connect to RoboDog</h2>
+        <p id="view-description">The camera view will appear here.</p>
+      </div>
+    </section>
+    <section id="connect-panel">
+      <p>Connect your phone and Raspberry Pi to the same Wi-Fi, then open the Pi’s address in your phone’s browser.</p>
+      <form id="connect-form">
+        <label class="sr-only" for="passphrase">Camera passphrase</label>
+        <input id="passphrase" type="password" placeholder="Camera passphrase" autocomplete="current-password" minlength="12" required>
+        <button id="connect" type="submit">Connect</button>
+      </form>
+    </section>
+    <p id="notice" role="alert"></p>
+    <noscript><p>Enable JavaScript to connect to the camera.</p></noscript>
+  </main>
+</body>
+</html>
