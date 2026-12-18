@@ -1,29 +1,58 @@
+
+# ==============================
 # Python cache
+# ==============================
 __pycache__/
 *.py[cod]
+*.pyo
 
+# ==============================
 # Virtual environments
+# ==============================
 venv/
 .venv/
 env/
+.venv-web/
 
-# VS Code
+# ==============================
+# Environment variables / secrets
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# IDE and editor
+# ==============================
 .vscode/
 
-# Training data
+# ==============================
+# Training data and downloaded resources
+# ==============================
 dataset/
-
-# Trained models
 models/
-
-# Downloaded Vosk model
 vosk-model-small-en-us-0.15/
+webapp/data/
 
-# Temporary files
+# ==============================
+# Temporary files and logs
+# ==============================
 tempCodeRunnerFile.py
+*.log
+.ipynb_checkpoints/
 
-# ZIP files
+# ==============================
+# Archives
+# ==============================
 *.zip
 
-# Images (optional)
+# ==============================
+# Operating system files
+# ==============================
+.DS_Store
+Thumbs.db
+
+# ==============================
+# Optional image directory
+# ==============================
 image/

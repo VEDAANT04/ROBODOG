@@ -1,0 +1,20 @@
+[Unit]
+Description=RoboDog camera dashboard
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+# Replace YOUR_USER with your Raspberry Pi login in all three paths below.
+User=YOUR_USER
+WorkingDirectory=/home/YOUR_USER/robodog
+EnvironmentFile=/home/YOUR_USER/robodog/webapp/.env
+ExecStart=/home/YOUR_USER/robodog/.venv-web/bin/python -m webapp.app
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=10
+UMask=0077
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target
